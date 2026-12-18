@@ -13,7 +13,7 @@
   },
   "communication": {
     "label": "Communication",
-    "products": ["microbus","micronet","umesh","num8-lup","nexum"]
+    "products": ["microbus","micronet","umesh","num8-lup","nexum","iobusmonitor","rtulogsuite"]
   },
   "deterministic-control": {
     "label": "Deterministic control",
@@ -21,7 +21,7 @@
   },
   "runtime-infrastructure": {
     "label": "Runtime infrastructure",
-    "products": ["basalt-net","nexum","implicitnet","compost","defer","cguard","microres","microbus","microtimer","microwdt"]
+    "products": ["basalt-net","nexum","implicitnet","compost","defer","cguard","microres","microbus","microtimer","microwdt","iobusmonitor","rtulogsuite","crudframework","multigpuhelper"]
   },
   "data-formats": {
     "label": "Data formats",
@@ -29,6 +29,6 @@
   },
   "embedded-utilities": {
     "label": "Embedded utilities",
-    "products": ["safemath","microassert","microtest","microsh","microcrypt","microdh","micro-toolkit","axiom-one","loxperm","loxsort","microflash","equishift"]
+    "products": ["safemath","microassert","microtest","microsh","microcrypt","microdh","micro-toolkit","axiom-one","loxperm","loxsort","microflash","equishift","securebox-hw","pragotron-controller"]
   }
 }

@@ -598,5 +598,77 @@
     "repository": "https://github.com/Vanderhell/EquiShift",
     "description": "Deterministic C11 primitives for safe constraint-preserving transfers on embedded systems, with caller-owned state, checked arithmetic and exact sequence restoration.",
     "tags": []
+  },
+  {
+    "slug": "iobusmonitor",
+    "name": "IOBusMonitor",
+    "family": "Additional projects",
+    "status": "Development",
+    "version": null,
+    "language": "C#",
+    "license": "See repository",
+    "repository": "https://github.com/Vanderhell/IOBusMonitor",
+    "description": "Multi-protocol desktop tool for Modbus TCP/RTU and Siemens S7 PLCs.",
+    "tags": []
+  },
+  {
+    "slug": "rtulogsuite",
+    "name": "RTULogSuite",
+    "family": "Additional projects",
+    "status": "Development",
+    "version": null,
+    "language": "C++ / C#",
+    "license": "See repository",
+    "repository": "https://github.com/Vanderhell/RTULogSuite",
+    "description": "Modbus RTU logging toolchain combining ESP32 firmware with a Windows visualization application.",
+    "tags": []
+  },
+  {
+    "slug": "crudframework",
+    "name": "CrudFramework",
+    "family": "Additional projects",
+    "status": "Development",
+    "version": null,
+    "language": "C#",
+    "license": "See repository",
+    "repository": "https://github.com/Vanderhell/CrudFramework",
+    "description": "Lightweight CRUD framework for .NET with EF Core, SQLite, SQL Server and WPF-ready bindings.",
+    "tags": []
+  },
+  {
+    "slug": "multigpuhelper",
+    "name": "MultiGpuHelper",
+    "family": "Additional projects",
+    "status": "Development",
+    "version": null,
+    "language": "C#",
+    "license": "See repository",
+    "repository": "https://github.com/Vanderhell/MultiGpuHelper",
+    "description": "C# library for scheduling compute workloads across multiple GPUs.",
+    "tags": []
+  },
+  {
+    "slug": "securebox-hw",
+    "name": "securebox-hw",
+    "family": "Additional projects",
+    "status": "Experimental",
+    "version": null,
+    "language": "C++",
+    "license": "See repository",
+    "repository": "https://github.com/Vanderhell/securebox-hw",
+    "description": "Secure hardware password manager concept on ESP32-S3 with external encrypted storage.",
+    "tags": []
+  },
+  {
+    "slug": "pragotron-controller",
+    "name": "Pragotron-Controller",
+    "family": "Additional projects",
+    "status": "Experimental",
+    "version": null,
+    "language": "C++",
+    "license": "See repository",
+    "repository": "https://github.com/Vanderhell/Pragotron-Controller",
+    "description": "Minute-impulse controller for a Pragotron stepper clock.",
+    "tags": []
   }
 ]
