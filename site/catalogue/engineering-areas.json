@@ -29,6 +29,6 @@
   },
   "embedded-utilities": {
     "label": "Embedded utilities",
-    "products": ["safemath","microassert","microtest","microsh","microcrypt","microdh","micro-toolkit","axiom-one","loxperm","loxsort","microflash","equishift","securebox-hw","pragotron-controller"]
+    "products": ["safemath","microassert","microtest","microsh","microcrypt","microdh","micro-toolkit","axiom-one","loxperm","loxsort","microflash","equishift","securebox-hw","pragotron-controller","orbitra","microcodec","runa","aervault","silitra","sequencestate","bounded-reversible-permutation","bounded-reversible-cycle","reverspace","cuberank","mobiustrajectory","cyclaxis","signumera","estimora","certivox","binavex","stabilora","vectrava","chronovex","angulora","claudaris","quantelis","modulenta","locadex","arithexa","bitvanta","codivera","combinera","geomaris","gridelis","nomenza","orderia","phaselis","quantiva","regulenta","rendera","sensorium","signova","statelis","storevia","temporis","nexora","nexora-memory","nexora-adapt","nexora-assoc","nexora-predict","nexora-rules","nexora-graph","nexora-compress","nexora-organic"]
   }
 }
