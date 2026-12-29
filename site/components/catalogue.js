@@ -7,7 +7,7 @@ const slug = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, '
 const familyNames = {
   'LOX': 'LOX',
   'Micro-toolkit': 'Micro Toolkit',
-  'Axiom One primitives': 'Axiom One',
+  'Deterministic primitives': 'Deterministic Primitives',
   'Additional projects': 'Independent Systems'
 };
 const productAreas = Object.fromEntries(Object.entries(areas).flatMap(([key, area]) => area.products.map(product => [product, key])));

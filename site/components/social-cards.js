@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const areas = require('../catalogue/engineering-areas.json');
 
 const escape = value => String(value || '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&apos;' })[c]);
-const familyTone = family => family === 'LOX' ? '#48c9e0' : family === 'Micro-toolkit' ? '#8ed8b8' : family === 'Axiom One primitives' ? '#bdadff' : '#64b7ff';
+const familyTone = family => family === 'LOX' ? '#48c9e0' : family === 'Micro-toolkit' ? '#8ed8b8' : family === 'Deterministic primitives' ? '#bdadff' : '#64b7ff';
 
 function renderSocialCard(product, root) {
   const area = Object.entries(areas).find(([, value]) => value.products.includes(product.slug));

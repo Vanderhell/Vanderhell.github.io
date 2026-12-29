@@ -20,7 +20,7 @@
   const search=document.querySelector('#project-search'), selects=[...document.querySelectorAll('[data-filter]')], cards=[...document.querySelectorAll('[data-project-card]')], empty=document.querySelector('.empty');
   const resultCount=document.querySelector('[data-result-count]');
   function filter(){const q=(search?.value||'').toLocaleLowerCase();let shown=0;cards.forEach(c=>{const ok=(!q||c.textContent.toLocaleLowerCase().includes(q))&&selects.every(s=>{if(!s.value)return true;const value=c.dataset[s.dataset.filter]||'';return value===s.value||value.split(/\s+/).includes(s.value)});c.hidden=!ok;if(ok)shown++});if(empty){empty.hidden=shown!==0;empty.style.display=shown?'none':''}if(resultCount)resultCount.textContent=String(shown)}
-  if(selects.length){const params=new URLSearchParams(location.search);selects.forEach(select=>{const requested=params.get(select.dataset.filter);if(requested&&[...select.options].some(option=>option.value===requested))select.value=requested})}
+  if(selects.length){const params=new URLSearchParams(location.search);selects.forEach(select=>{const raw=params.get(select.dataset.filter);const requested=select.dataset.filter==='family'&&raw==='Axiom One primitives'?'Deterministic primitives':raw;if(requested&&[...select.options].some(option=>option.value===requested))select.value=requested})}
   if(cards.length)filter();
   search?.addEventListener('input',filter);selects.forEach(s=>s.addEventListener('change',()=>{filter();track('use_filter',{filter:s.dataset.filter,value:s.value})}));
   document.querySelector('[data-filter-reset]')?.addEventListener('click',()=>{if(search)search.value='';selects.forEach(s=>s.value='');filter();search?.focus()});

@@ -28,7 +28,8 @@ const addCatalogueCounts = html => html
   .replace(/<span\b([^>]*data-family-count="([^"]+)"[^>]*)>[\s\S]*?<\/span>/g, (_, attrs, family) => `<span${attrs}>${products.filter(product => product.family === family).length}</span>`);
 const reviseNavigation = html => html
   .replaceAll('>Additional projects</a>', '>Independent Systems</a>')
-  .replaceAll('>Beyond LOX</a>', '>Independent Systems</a>');
+  .replaceAll('>Beyond LOX</a>', '>Independent Systems</a>')
+  .replace(/(<a href="(?:\.\.\/)?axiom-one\.html"[^>]*>)Axiom One(<\/a>)/g, '$1Primitives$2');
 const productMetadata = (html, product) => {
   const title = `${product.name} — Vanderhell Development`;
   const image = `https://vanderhell.github.io/og/products/${product.slug}.svg`;

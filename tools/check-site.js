@@ -82,7 +82,7 @@ const cataloguePage = fs.readFileSync(path.join(root, 'all-projects.html'), 'utf
 if (!new RegExp(`data-catalogue-count[^>]*>${products.length}<`, 'i').test(cataloguePage)) errors.push('stale project count in catalogue page');
 if ((cataloguePage.match(/<article class="ds-catalogue-item" data-project-card/g) || []).length !== products.length) errors.push('catalogue page card count mismatch');
 for (const field of ['family', 'status', 'language', 'areas']) if (!cataloguePage.includes(`data-filter="${field}"`)) errors.push(`catalogue page missing ${field} filter`);
-const familyPages = { 'LOX': 'lox-family.html', 'Micro-toolkit': 'micro-toolkit.html', 'Axiom One primitives': 'axiom-one.html', 'Additional projects': 'beyond-lox.html' };
+const familyPages = { 'LOX': 'lox-family.html', 'Micro-toolkit': 'micro-toolkit.html', 'Deterministic primitives': 'axiom-one.html', 'Additional projects': 'beyond-lox.html' };
 for (const [family, pageName] of Object.entries(familyPages)) {
   const page = fs.readFileSync(path.join(root, pageName), 'utf8');
   const expectedCount = products.filter(product => product.family === family).length;

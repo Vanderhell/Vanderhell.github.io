@@ -1,7 +1,7 @@
 # Vanderhell Development product site
 
 Static HTML/CSS/JavaScript product site for the LOX family, Micro Toolkit,
-Axiom One and independent Vanderhell systems.
+Deterministic Primitives (including Axiom One) and independent Vanderhell systems.
 
 ## Site architecture
 
