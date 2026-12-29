@@ -1,34 +1,175 @@
 {
   "storage-persistence": {
     "label": "Storage & persistence",
-    "products": ["loxdb","loxdb-pro","loxdust","iotspool","microconf","micoring","microflash","num8","nvlog","panicdump"]
+    "products": [
+      "loxdb",
+      "loxdb-pro",
+      "loxdust",
+      "iotspool",
+      "microconf",
+      "micoring",
+      "microflash",
+      "num8",
+      "nvlog",
+      "panicdump"
+    ]
   },
   "recovery-lifecycle": {
     "label": "Recovery & lifecycle",
-    "products": ["loxseq","loxboot","loxguard","iotspool","microboot","microota","basalt-net","panicdump"]
+    "products": [
+      "loxseq",
+      "loxboot",
+      "loxguard",
+      "iotspool",
+      "microboot",
+      "microota",
+      "basalt-net",
+      "panicdump"
+    ]
   },
   "diagnostics": {
     "label": "Diagnostics",
-    "products": ["loxalarm","loxguard","mcu-malloc-tracker","microlog","microhealth","microassert","microwdt","panicdump"]
+    "products": [
+      "loxalarm",
+      "loxguard",
+      "mcu-malloc-tracker",
+      "microlog",
+      "microhealth",
+      "microassert",
+      "microwdt",
+      "panicdump",
+      "lunapath"
+    ]
   },
   "communication": {
     "label": "Communication",
-    "products": ["microbus","micronet","umesh","num8-lup","nexum","iobusmonitor","rtulogsuite"]
+    "products": [
+      "microbus",
+      "micronet",
+      "umesh",
+      "num8-lup",
+      "nexum",
+      "iobusmonitor",
+      "rtulogsuite"
+    ]
   },
   "deterministic-control": {
     "label": "Deterministic control",
-    "products": ["loxbudget","loxseq","loxperm","loxalarm","loxsort","microfsm","microres","microtimer","axiom-one","graygyre","skipspace","implicitnet","equishift"]
+    "products": [
+      "loxbudget",
+      "loxseq",
+      "loxperm",
+      "loxalarm",
+      "loxsort",
+      "microfsm",
+      "microres",
+      "microtimer",
+      "axiom-one",
+      "graygyre",
+      "skipspace",
+      "implicitnet",
+      "equishift"
+    ]
   },
   "runtime-infrastructure": {
     "label": "Runtime infrastructure",
-    "products": ["basalt-net","nexum","implicitnet","compost","defer","cguard","microres","microbus","microtimer","microwdt","iobusmonitor","rtulogsuite","crudframework","multigpuhelper"]
+    "products": [
+      "basalt-net",
+      "nexum",
+      "implicitnet",
+      "compost",
+      "defer",
+      "cguard",
+      "microres",
+      "microbus",
+      "microtimer",
+      "microwdt",
+      "iobusmonitor",
+      "rtulogsuite",
+      "crudframework",
+      "multigpuhelper"
+    ]
   },
   "data-formats": {
     "label": "Data formats",
-    "products": ["ironfamily-fileengine","microcbor","microconf","loxc","num8","nvlog"]
+    "products": [
+      "ironfamily-fileengine",
+      "microcbor",
+      "microconf",
+      "loxc",
+      "num8",
+      "nvlog"
+    ]
   },
   "embedded-utilities": {
     "label": "Embedded utilities",
-    "products": ["safemath","microassert","microtest","microsh","microcrypt","microdh","micro-toolkit","axiom-one","loxperm","loxsort","microflash","equishift","securebox-hw","pragotron-controller","orbitra","microcodec","runa","aervault","silitra","sequencestate","bounded-reversible-permutation","bounded-reversible-cycle","reverspace","cuberank","mobiustrajectory","cyclaxis","signumera","estimora","certivox","binavex","stabilora","vectrava","chronovex","angulora","claudaris","quantelis","modulenta","locadex","arithexa","bitvanta","codivera","combinera","geomaris","gridelis","nomenza","orderia","phaselis","quantiva","regulenta","rendera","sensorium","signova","statelis","storevia","temporis","nexora","nexora-memory","nexora-adapt","nexora-assoc","nexora-predict","nexora-rules","nexora-graph","nexora-compress","nexora-organic"]
+    "products": [
+      "safemath",
+      "microassert",
+      "microtest",
+      "microsh",
+      "microcrypt",
+      "microdh",
+      "micro-toolkit",
+      "axiom-one",
+      "loxperm",
+      "loxsort",
+      "microflash",
+      "equishift",
+      "securebox-hw",
+      "pragotron-controller",
+      "orbitra",
+      "microcodec",
+      "runa",
+      "aervault",
+      "silitra",
+      "sequencestate",
+      "bounded-reversible-permutation",
+      "bounded-reversible-cycle",
+      "reverspace",
+      "cuberank",
+      "mobiustrajectory",
+      "cyclaxis",
+      "signumera",
+      "estimora",
+      "certivox",
+      "binavex",
+      "stabilora",
+      "vectrava",
+      "chronovex",
+      "angulora",
+      "claudaris",
+      "quantelis",
+      "modulenta",
+      "locadex",
+      "arithexa",
+      "bitvanta",
+      "codivera",
+      "combinera",
+      "geomaris",
+      "gridelis",
+      "nomenza",
+      "orderia",
+      "phaselis",
+      "quantiva",
+      "regulenta",
+      "rendera",
+      "sensorium",
+      "signova",
+      "statelis",
+      "storevia",
+      "temporis",
+      "nexora",
+      "nexora-memory",
+      "nexora-adapt",
+      "nexora-assoc",
+      "nexora-predict",
+      "nexora-rules",
+      "nexora-graph",
+      "nexora-compress",
+      "nexora-organic",
+      "lunapath",
+      "mutavex"
+    ]
   }
 }

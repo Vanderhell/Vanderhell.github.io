@@ -1270,5 +1270,37 @@
     "repository": "https://github.com/Vanderhell/nexora-organic",
     "description": "Bounded self-organizing binary networks and deterministic local interaction mechanisms.",
     "tags": []
+  },
+  {
+    "slug": "lunapath",
+    "name": "LunaPath",
+    "family": "Additional projects",
+    "status": "Development",
+    "version": null,
+    "language": "C17",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/Vanderhell/LunaPath",
+    "description": "Allocation-free hierarchical binary paths and ordered-event integrity guards for deterministic firmware.",
+    "tags": [
+      "path",
+      "CRC",
+      "event integrity"
+    ]
+  },
+  {
+    "slug": "mutavex",
+    "name": "Mutavex",
+    "family": "Additional projects",
+    "status": "Experimental",
+    "version": null,
+    "language": "C11",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/Vanderhell/Mutavex",
+    "description": "Experimental keyed derivation primitive with bounded local state and deterministic variable-length output.",
+    "tags": [
+      "derivation",
+      "research",
+      "bounded memory"
+    ]
   }
 ]

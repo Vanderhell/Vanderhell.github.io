@@ -29,8 +29,8 @@ const independentGroups = [
   { title: 'Persistent data & formats', slugs: ['iotspool','ironfamily-fileengine','num8','nvlog'] },
   { title: 'Communication & update transport', slugs: ['umesh','num8-lup'] },
   { title: 'Execution & runtime systems', slugs: ['basalt-net','nexum','implicitnet'] },
-  { title: 'Research & simulation', slugs: ['compost'] },
-  { title: 'Diagnostics, safety & utilities', slugs: ['cguard','defer','mcu-malloc-tracker','panicdump','safemath'] }
+  { title: 'Research & simulation', slugs: ['compost','mutavex'] },
+  { title: 'Diagnostics, safety & utilities', slugs: ['cguard','defer','mcu-malloc-tracker','panicdump','safemath','lunapath'] }
 ];
 
 function renderIndependentProducts(products) {
