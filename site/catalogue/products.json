@@ -4,7 +4,7 @@
     "name": "LOX DB",
     "family": "LOX",
     "status": "Stable",
-    "version": "v1.5.3",
+    "version": "v1.5.4",
     "language": "C99",
     "license": "MIT",
     "repository": "https://github.com/Vanderhell/loxdb",
